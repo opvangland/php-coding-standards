@@ -1,0 +1,31 @@
+{
+    "type": "phpcodesniffer-standard",
+    "name": "opvangland/php-coding-standards",
+    "description": "The coding standards for PHP_CodeSniffer we use at Opvangland.",
+    "homepage": "https://www.opvangland.nl",
+    "license": "MIT",
+    "keywords": [
+        "opvangland",
+        "coding-standards",
+        "coding",
+        "standard",
+        "standards",
+        "cs",
+        "code",
+        "style",
+        "sniffer",
+        "rules",
+        "sniffs",
+        "checks"
+    ],
+    "require": {
+        "php": ">=8.5",
+        "doctrine/coding-standard": "^14.0"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}
